@@ -1,0 +1,10 @@
+# C++ build artifacts
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.out
+
+# IDE & build directories
+.vs/
+build/
